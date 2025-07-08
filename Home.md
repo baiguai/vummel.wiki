@@ -1,0 +1,1 @@
+Vummel is a UML diagram application - that is a stand alone HTML file - AND utilizes vim-style key bindings!
